@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/send"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="send"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/gallery"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="gallery"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/call"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="call"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/calculator"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="calculator"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/exit"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="exit"
+        app:showAsAction="ifRoom" />
+
+</menu>
