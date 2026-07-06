@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Search action (show on Toolbar if space allows) -->
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="Search"
+        app:showAsAction="ifRoom" />
+
+    <!-- Share action (always show on Toolbar) -->
+    <item
+        android:id="@+id/action_share"
+        android:icon="@drawable/ic_share"
+        android:title="Share"
+        app:showAsAction="always" />
+
+    <!-- Submenu for changing background color -->
+    <item
+        android:id="@+id/submenu_background"
+        android:title="Change Background">
+        <menu>
+            <item
+                android:id="@+id/action_bg_default"
+                android:title="Default (Purple)" />
+            <item
+                android:id="@+id/action_bg_red"
+                android:title="Red" />
+            <item
+                android:id="@+id/action_bg_green"
+                android:title="Green" />
+            <item
+                android:id="@+id/action_bg_blue"
+                android:title="Blue" />
+        </menu>
+    </item>
+
+    <!-- Checkable Formatting Option: Bold Text -->
+    <item
+        android:id="@+id/action_toggle_bold"
+        android:title="Enable Bold Text"
+        android:checkable="true"
+        app:showAsAction="never" />
+
+    <!-- Checkable Formatting Option: Large Font -->
+    <item
+        android:id="@+id/action_toggle_large"
+        android:title="Toggle Large Font"
+        android:checkable="true"
+        app:showAsAction="never" />
+
+    <!-- About Dialog Option -->
+    <item
+        android:id="@+id/action_about"
+        android:title="About"
+        app:showAsAction="never" />
+
+    <!-- Reset Settings Option -->
+    <item
+        android:id="@+id/action_reset"
+        android:title="Reset Settings"
+        app:showAsAction="never" />
+
+</menu>
